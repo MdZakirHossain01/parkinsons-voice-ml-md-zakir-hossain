@@ -1,0 +1,16 @@
+{
+ "figure": "figure_02_workflow.png",
+ "filters": "schematic",
+ "seed": null,
+ "protocol": "all",
+ "output_sha256": "29d116bd5e9b34f16a201a550df1f4a5663e274bc935eba8b5a13679c0de8093",
+ "source_data": {
+  "training_only_steps": [
+   "Correlation filter |r| > 0.85",
+   "RFE (random forest)",
+   "Min-Max scaling",
+   "SMOTE",
+   "Fit model (ten classifiers)"
+  ]
+ }
+}

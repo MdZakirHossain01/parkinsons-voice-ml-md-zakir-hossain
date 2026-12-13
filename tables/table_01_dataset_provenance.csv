@@ -1,0 +1,14 @@
+item,value
+dataset,UCI Parkinsons
+source_url,https://archive.ics.uci.edu/dataset/174/parkinsons
+license,CC BY 4.0
+retrieved_utc,2026-12-13T22:41:57.537873+00:00
+sha256,a36116c2deac07895b79ce97a2f99a1b3720ac4892995ff5c3b9ccb397ed2bc5
+rows,195
+columns,24
+n_features,22
+duplicate_rows,0
+missing_values,0
+speaker_id_available,True
+speaker_codes,32
+python,3.11.9

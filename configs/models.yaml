@@ -1,0 +1,11 @@
+# Keyword overrides per model. random_state comes from the run seed and is not set here.
+lightgbm: {verbosity: -1, n_jobs: 1}
+random_forest: {n_estimators: 300}
+xgboost: {eval_metric: logloss, n_jobs: 1}
+adaboost: {}
+bagging: {}
+decision_tree: {}
+logistic_regression: {max_iter: 5000}
+svm: {probability: true}
+knn: {}
+naive_bayes: {}

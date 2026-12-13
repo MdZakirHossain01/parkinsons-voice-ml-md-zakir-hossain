@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.env
+# The dataset is downloaded by the CLI, not redistributed here.
+data/raw/*
+data/interim/*
+data/processed/*
+artifacts/models/*
+artifacts/predictions/*
+!**/.gitkeep

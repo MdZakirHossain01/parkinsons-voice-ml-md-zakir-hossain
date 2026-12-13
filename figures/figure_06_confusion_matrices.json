@@ -1,0 +1,139 @@
+{
+ "figure": "figure_06_confusion_matrices.png",
+ "filters": "selected features, first seed",
+ "seed": 7,
+ "protocol": "speaker_aware",
+ "output_sha256": "377fe8e647f3c37730fb5765b764661461cc5acea4c06e02cb4cecd50965114a",
+ "source_data": [
+  {
+   "model": "lightgbm",
+   "matrix": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "model": "random_forest",
+   "matrix": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "model": "xgboost",
+   "matrix": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "model": "adaboost",
+   "matrix": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     26
+    ]
+   ]
+  },
+  {
+   "model": "bagging",
+   "matrix": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     28
+    ]
+   ]
+  },
+  {
+   "model": "decision_tree",
+   "matrix": [
+    [
+     0,
+     6
+    ],
+    [
+     2,
+     29
+    ]
+   ]
+  },
+  {
+   "model": "logistic_regression",
+   "matrix": [
+    [
+     2,
+     4
+    ],
+    [
+     8,
+     23
+    ]
+   ]
+  },
+  {
+   "model": "svm",
+   "matrix": [
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     27
+    ]
+   ]
+  },
+  {
+   "model": "knn",
+   "matrix": [
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     27
+    ]
+   ]
+  },
+  {
+   "model": "naive_bayes",
+   "matrix": [
+    [
+     1,
+     5
+    ],
+    [
+     9,
+     22
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+protocol,seed,model,feature_set,feature_selection,split_method,tn,fp,fn,tp
+row_level,7,lightgbm,all,none,row-level stratified hold-out,9,1,0,29
+row_level,7,random_forest,all,none,row-level stratified hold-out,9,1,1,28
+row_level,7,xgboost,all,none,row-level stratified hold-out,9,1,0,29
+row_level,7,adaboost,all,none,row-level stratified hold-out,9,1,1,28
+row_level,7,bagging,all,none,row-level stratified hold-out,9,1,1,28
+row_level,7,decision_tree,all,none,row-level stratified hold-out,9,1,0,29
+row_level,7,logistic_regression,all,none,row-level stratified hold-out,10,0,6,23
+row_level,7,svm,all,none,row-level stratified hold-out,10,0,3,26
+row_level,7,knn,all,none,row-level stratified hold-out,9,1,3,26
+row_level,7,naive_bayes,all,none,row-level stratified hold-out,10,0,9,20
+row_level,7,lightgbm,selected,correlation+RFE,row-level stratified hold-out,8,2,0,29
+row_level,7,random_forest,selected,correlation+RFE,row-level stratified hold-out,9,1,0,29
+row_level,7,xgboost,selected,correlation+RFE,row-level stratified hold-out,9,1,0,29
+row_level,7,adaboost,selected,correlation+RFE,row-level stratified hold-out,9,1,2,27
+row_level,7,bagging,selected,correlation+RFE,row-level stratified hold-out,9,1,1,28
+row_level,7,decision_tree,selected,correlation+RFE,row-level stratified hold-out,9,1,1,28
+row_level,7,logistic_regression,selected,correlation+RFE,row-level stratified hold-out,8,2,7,22
+row_level,7,svm,selected,correlation+RFE,row-level stratified hold-out,10,0,1,28
+row_level,7,knn,selected,correlation+RFE,row-level stratified hold-out,9,1,3,26
+row_level,7,naive_bayes,selected,correlation+RFE,row-level stratified hold-out,8,2,7,22
+row_level,17,lightgbm,all,none,row-level stratified hold-out,9,1,3,26
+row_level,17,random_forest,all,none,row-level stratified hold-out,8,2,1,28
+row_level,17,xgboost,all,none,row-level stratified hold-out,8,2,2,27
+row_level,17,adaboost,all,none,row-level stratified hold-out,9,1,3,26
+row_level,17,bagging,all,none,row-level stratified hold-out,9,1,3,26
+row_level,17,decision_tree,all,none,row-level stratified hold-out,7,3,1,28
+row_level,17,logistic_regression,all,none,row-level stratified hold-out,8,2,7,22
+row_level,17,svm,all,none,row-level stratified hold-out,10,0,7,22
+row_level,17,knn,all,none,row-level stratified hold-out,9,1,4,25
+row_level,17,naive_bayes,all,none,row-level stratified hold-out,10,0,13,16
+row_level,17,lightgbm,selected,correlation+RFE,row-level stratified hold-out,7,3,1,28
+row_level,17,random_forest,selected,correlation+RFE,row-level stratified hold-out,8,2,1,28
+row_level,17,xgboost,selected,correlation+RFE,row-level stratified hold-out,7,3,0,29
+row_level,17,adaboost,selected,correlation+RFE,row-level stratified hold-out,6,4,3,26
+row_level,17,bagging,selected,correlation+RFE,row-level stratified hold-out,9,1,2,27
+row_level,17,decision_tree,selected,correlation+RFE,row-level stratified hold-out,6,4,2,27
+row_level,17,logistic_regression,selected,correlation+RFE,row-level stratified hold-out,8,2,7,22
+row_level,17,svm,selected,correlation+RFE,row-level stratified hold-out,9,1,4,25
+row_level,17,knn,selected,correlation+RFE,row-level stratified hold-out,8,2,5,24
+row_level,17,naive_bayes,selected,correlation+RFE,row-level stratified hold-out,10,0,13,16
+row_level,27,lightgbm,all,none,row-level stratified hold-out,9,1,2,27
+row_level,27,random_forest,all,none,row-level stratified hold-out,9,1,3,26
+row_level,27,xgboost,all,none,row-level stratified hold-out,8,2,2,27
+row_level,27,adaboost,all,none,row-level stratified hold-out,9,1,3,26
+row_level,27,bagging,all,none,row-level stratified hold-out,8,2,3,26
+row_level,27,decision_tree,all,none,row-level stratified hold-out,8,2,1,28
+row_level,27,logistic_regression,all,none,row-level stratified hold-out,7,3,7,22
+row_level,27,svm,all,none,row-level stratified hold-out,9,1,7,22
+row_level,27,knn,all,none,row-level stratified hold-out,10,0,8,21
+row_level,27,naive_bayes,all,none,row-level stratified hold-out,10,0,12,17
+row_level,27,lightgbm,selected,correlation+RFE,row-level stratified hold-out,9,1,3,26
+row_level,27,random_forest,selected,correlation+RFE,row-level stratified hold-out,9,1,3,26
+row_level,27,xgboost,selected,correlation+RFE,row-level stratified hold-out,9,1,2,27
+row_level,27,adaboost,selected,correlation+RFE,row-level stratified hold-out,9,1,3,26
+row_level,27,bagging,selected,correlation+RFE,row-level stratified hold-out,8,2,4,25
+row_level,27,decision_tree,selected,correlation+RFE,row-level stratified hold-out,9,1,1,28
+row_level,27,logistic_regression,selected,correlation+RFE,row-level stratified hold-out,6,4,6,23
+row_level,27,svm,selected,correlation+RFE,row-level stratified hold-out,9,1,4,25
+row_level,27,knn,selected,correlation+RFE,row-level stratified hold-out,10,0,6,23
+row_level,27,naive_bayes,selected,correlation+RFE,row-level stratified hold-out,9,1,6,23
+row_level,37,lightgbm,all,none,row-level stratified hold-out,9,1,1,28
+row_level,37,random_forest,all,none,row-level stratified hold-out,9,1,3,26
+row_level,37,xgboost,all,none,row-level stratified hold-out,8,2,4,25
+row_level,37,adaboost,all,none,row-level stratified hold-out,8,2,4,25
+row_level,37,bagging,all,none,row-level stratified hold-out,7,3,3,26
+row_level,37,decision_tree,all,none,row-level stratified hold-out,8,2,4,25
+row_level,37,logistic_regression,all,none,row-level stratified hold-out,8,2,6,23
+row_level,37,svm,all,none,row-level stratified hold-out,10,0,7,22
+row_level,37,knn,all,none,row-level stratified hold-out,10,0,5,24
+row_level,37,naive_bayes,all,none,row-level stratified hold-out,9,1,8,21
+row_level,37,lightgbm,selected,correlation+RFE,row-level stratified hold-out,9,1,2,27
+row_level,37,random_forest,selected,correlation+RFE,row-level stratified hold-out,8,2,2,27
+row_level,37,xgboost,selected,correlation+RFE,row-level stratified hold-out,8,2,2,27
+row_level,37,adaboost,selected,correlation+RFE,row-level stratified hold-out,8,2,5,24
+row_level,37,bagging,selected,correlation+RFE,row-level stratified hold-out,9,1,3,26
+row_level,37,decision_tree,selected,correlation+RFE,row-level stratified hold-out,8,2,3,26
+row_level,37,logistic_regression,selected,correlation+RFE,row-level stratified hold-out,7,3,6,23
+row_level,37,svm,selected,correlation+RFE,row-level stratified hold-out,8,2,4,25
+row_level,37,knn,selected,correlation+RFE,row-level stratified hold-out,10,0,2,27
+row_level,37,naive_bayes,selected,correlation+RFE,row-level stratified hold-out,9,1,7,22
+row_level,47,lightgbm,all,none,row-level stratified hold-out,10,0,1,28
+row_level,47,random_forest,all,none,row-level stratified hold-out,10,0,4,25
+row_level,47,xgboost,all,none,row-level stratified hold-out,9,1,1,28
+row_level,47,adaboost,all,none,row-level stratified hold-out,9,1,10,19
+row_level,47,bagging,all,none,row-level stratified hold-out,8,2,6,23
+row_level,47,decision_tree,all,none,row-level stratified hold-out,9,1,6,23
+row_level,47,logistic_regression,all,none,row-level stratified hold-out,9,1,10,19
+row_level,47,svm,all,none,row-level stratified hold-out,10,0,10,19
+row_level,47,knn,all,none,row-level stratified hold-out,9,1,6,23
+row_level,47,naive_bayes,all,none,row-level stratified hold-out,8,2,13,16
+row_level,47,lightgbm,selected,correlation+RFE,row-level stratified hold-out,9,1,2,27
+row_level,47,random_forest,selected,correlation+RFE,row-level stratified hold-out,10,0,2,27
+row_level,47,xgboost,selected,correlation+RFE,row-level stratified hold-out,10,0,3,26
+row_level,47,adaboost,selected,correlation+RFE,row-level stratified hold-out,9,1,5,24
+row_level,47,bagging,selected,correlation+RFE,row-level stratified hold-out,10,0,2,27
+row_level,47,decision_tree,selected,correlation+RFE,row-level stratified hold-out,10,0,4,25
+row_level,47,logistic_regression,selected,correlation+RFE,row-level stratified hold-out,9,1,10,19
+row_level,47,svm,selected,correlation+RFE,row-level stratified hold-out,9,1,8,21
+row_level,47,knn,selected,correlation+RFE,row-level stratified hold-out,9,1,5,24
+row_level,47,naive_bayes,selected,correlation+RFE,row-level stratified hold-out,8,2,11,18
+speaker_aware,7,lightgbm,all,none,speaker-grouped stratified 1/5 hold-out,1,5,0,31
+speaker_aware,7,random_forest,all,none,speaker-grouped stratified 1/5 hold-out,1,5,0,31
+speaker_aware,7,xgboost,all,none,speaker-grouped stratified 1/5 hold-out,1,5,0,31
+speaker_aware,7,adaboost,all,none,speaker-grouped stratified 1/5 hold-out,3,3,2,29
+speaker_aware,7,bagging,all,none,speaker-grouped stratified 1/5 hold-out,1,5,4,27
+speaker_aware,7,decision_tree,all,none,speaker-grouped stratified 1/5 hold-out,1,5,2,29
+speaker_aware,7,logistic_regression,all,none,speaker-grouped stratified 1/5 hold-out,3,3,8,23
+speaker_aware,7,svm,all,none,speaker-grouped stratified 1/5 hold-out,1,5,9,22
+speaker_aware,7,knn,all,none,speaker-grouped stratified 1/5 hold-out,0,6,3,28
+speaker_aware,7,naive_bayes,all,none,speaker-grouped stratified 1/5 hold-out,5,1,12,19
+speaker_aware,7,lightgbm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,2,4,1,30
+speaker_aware,7,random_forest,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,0,31
+speaker_aware,7,xgboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,2,4,1,30
+speaker_aware,7,adaboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,3,3,5,26
+speaker_aware,7,bagging,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,2,4,3,28
+speaker_aware,7,decision_tree,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,2,29
+speaker_aware,7,logistic_regression,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,2,4,8,23
+speaker_aware,7,svm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,1,5,4,27
+speaker_aware,7,knn,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,4,27
+speaker_aware,7,naive_bayes,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,1,5,9,22
+speaker_aware,17,lightgbm,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,random_forest,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,xgboost,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,adaboost,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,bagging,all,none,speaker-grouped stratified 1/5 hold-out,5,7,3,28
+speaker_aware,17,decision_tree,all,none,speaker-grouped stratified 1/5 hold-out,5,7,3,28
+speaker_aware,17,logistic_regression,all,none,speaker-grouped stratified 1/5 hold-out,11,1,1,30
+speaker_aware,17,svm,all,none,speaker-grouped stratified 1/5 hold-out,10,2,2,29
+speaker_aware,17,knn,all,none,speaker-grouped stratified 1/5 hold-out,5,7,4,27
+speaker_aware,17,naive_bayes,all,none,speaker-grouped stratified 1/5 hold-out,11,1,2,29
+speaker_aware,17,lightgbm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,1,30
+speaker_aware,17,random_forest,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,xgboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,1,30
+speaker_aware,17,adaboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,1,30
+speaker_aware,17,bagging,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,4,27
+speaker_aware,17,decision_tree,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,logistic_regression,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,11,1,2,29
+speaker_aware,17,svm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,29
+speaker_aware,17,knn,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,6,6,5,26
+speaker_aware,17,naive_bayes,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,9,3,1,30
+speaker_aware,27,lightgbm,all,none,speaker-grouped stratified 1/5 hold-out,0,6,7,24
+speaker_aware,27,random_forest,all,none,speaker-grouped stratified 1/5 hold-out,0,6,4,27
+speaker_aware,27,xgboost,all,none,speaker-grouped stratified 1/5 hold-out,1,5,6,25
+speaker_aware,27,adaboost,all,none,speaker-grouped stratified 1/5 hold-out,0,6,8,23
+speaker_aware,27,bagging,all,none,speaker-grouped stratified 1/5 hold-out,0,6,10,21
+speaker_aware,27,decision_tree,all,none,speaker-grouped stratified 1/5 hold-out,0,6,8,23
+speaker_aware,27,logistic_regression,all,none,speaker-grouped stratified 1/5 hold-out,0,6,9,22
+speaker_aware,27,svm,all,none,speaker-grouped stratified 1/5 hold-out,0,6,9,22
+speaker_aware,27,knn,all,none,speaker-grouped stratified 1/5 hold-out,2,4,8,23
+speaker_aware,27,naive_bayes,all,none,speaker-grouped stratified 1/5 hold-out,0,6,15,16
+speaker_aware,27,lightgbm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,1,5,6,25
+speaker_aware,27,random_forest,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,6,25
+speaker_aware,27,xgboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,2,4,4,27
+speaker_aware,27,adaboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,1,5,9,22
+speaker_aware,27,bagging,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,1,5,6,25
+speaker_aware,27,decision_tree,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,6,25
+speaker_aware,27,logistic_regression,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,9,22
+speaker_aware,27,svm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,7,24
+speaker_aware,27,knn,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,4,2,5,26
+speaker_aware,27,naive_bayes,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,0,6,11,20
+speaker_aware,37,lightgbm,all,none,speaker-grouped stratified 1/5 hold-out,7,5,4,27
+speaker_aware,37,random_forest,all,none,speaker-grouped stratified 1/5 hold-out,7,5,3,28
+speaker_aware,37,xgboost,all,none,speaker-grouped stratified 1/5 hold-out,7,5,3,28
+speaker_aware,37,adaboost,all,none,speaker-grouped stratified 1/5 hold-out,7,5,3,28
+speaker_aware,37,bagging,all,none,speaker-grouped stratified 1/5 hold-out,8,4,2,29
+speaker_aware,37,decision_tree,all,none,speaker-grouped stratified 1/5 hold-out,8,4,4,27
+speaker_aware,37,logistic_regression,all,none,speaker-grouped stratified 1/5 hold-out,9,3,13,18
+speaker_aware,37,svm,all,none,speaker-grouped stratified 1/5 hold-out,7,5,10,21
+speaker_aware,37,knn,all,none,speaker-grouped stratified 1/5 hold-out,7,5,7,24
+speaker_aware,37,naive_bayes,all,none,speaker-grouped stratified 1/5 hold-out,11,1,15,16
+speaker_aware,37,lightgbm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,7,5,3,28
+speaker_aware,37,random_forest,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,7,5,3,28
+speaker_aware,37,xgboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,8,4,2,29
+speaker_aware,37,adaboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,8,4,5,26
+speaker_aware,37,bagging,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,6,6,6,25
+speaker_aware,37,decision_tree,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,6,6,2,29
+speaker_aware,37,logistic_regression,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,8,4,12,19
+speaker_aware,37,svm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,7,5,9,22
+speaker_aware,37,knn,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,6,6,8,23
+speaker_aware,37,naive_bayes,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,9,3,13,18
+speaker_aware,47,lightgbm,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,random_forest,all,none,speaker-grouped stratified 1/5 hold-out,2,10,2,23
+speaker_aware,47,xgboost,all,none,speaker-grouped stratified 1/5 hold-out,3,9,2,23
+speaker_aware,47,adaboost,all,none,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,bagging,all,none,speaker-grouped stratified 1/5 hold-out,2,10,2,23
+speaker_aware,47,decision_tree,all,none,speaker-grouped stratified 1/5 hold-out,1,11,2,23
+speaker_aware,47,logistic_regression,all,none,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,svm,all,none,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,knn,all,none,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,naive_bayes,all,none,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,lightgbm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,random_forest,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,xgboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,adaboost,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,bagging,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,1,24
+speaker_aware,47,decision_tree,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,6,6,1,24
+speaker_aware,47,logistic_regression,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,svm,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,4,8,2,23
+speaker_aware,47,knn,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+speaker_aware,47,naive_bayes,selected,correlation+RFE,speaker-grouped stratified 1/5 hold-out,5,7,2,23
+smote_before_split,7,lightgbm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,7,random_forest,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,4,26
+smote_before_split,7,xgboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,1,29
+smote_before_split,7,adaboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,7,bagging,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,10,20
+smote_before_split,7,decision_tree,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,7,logistic_regression,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,11,19
+smote_before_split,7,svm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,9,21
+smote_before_split,7,knn,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,7,23
+smote_before_split,7,naive_bayes,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,16,14
+smote_before_split,7,lightgbm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,7,random_forest,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,4,26
+smote_before_split,7,xgboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,4,26
+smote_before_split,7,adaboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,7,bagging,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,4,26
+smote_before_split,7,decision_tree,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,7,logistic_regression,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,11,19
+smote_before_split,7,svm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,8,22
+smote_before_split,7,knn,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,7,23
+smote_before_split,7,naive_bayes,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",26,3,12,18
+smote_before_split,17,lightgbm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,17,random_forest,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,17,xgboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,2,28
+smote_before_split,17,adaboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,3,27
+smote_before_split,17,bagging,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,2,28
+smote_before_split,17,decision_tree,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,3,27
+smote_before_split,17,logistic_regression,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",23,6,7,23
+smote_before_split,17,svm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,17,knn,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,17,naive_bayes,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,9,21
+smote_before_split,17,lightgbm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",26,3,0,30
+smote_before_split,17,random_forest,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,17,xgboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,2,28
+smote_before_split,17,adaboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,3,27
+smote_before_split,17,bagging,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,1,29
+smote_before_split,17,decision_tree,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,3,27
+smote_before_split,17,logistic_regression,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",21,8,7,23
+smote_before_split,17,svm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,17,knn,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,2,28
+smote_before_split,17,naive_bayes,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",26,3,8,22
+smote_before_split,27,lightgbm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,0,30
+smote_before_split,27,random_forest,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,27,xgboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,27,adaboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,4,26
+smote_before_split,27,bagging,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,4,26
+smote_before_split,27,decision_tree,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,6,24
+smote_before_split,27,logistic_regression,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",25,4,7,23
+smote_before_split,27,svm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,6,24
+smote_before_split,27,knn,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,27,naive_bayes,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,11,19
+smote_before_split,27,lightgbm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,0,30
+smote_before_split,27,random_forest,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,27,xgboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,3,27
+smote_before_split,27,adaboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",24,5,4,26
+smote_before_split,27,bagging,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,27,decision_tree,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,6,24
+smote_before_split,27,logistic_regression,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",23,6,7,23
+smote_before_split,27,svm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,3,27
+smote_before_split,27,knn,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,27,naive_bayes,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",24,5,7,23
+smote_before_split,37,lightgbm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",26,3,1,29
+smote_before_split,37,random_forest,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,1,29
+smote_before_split,37,xgboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,1,29
+smote_before_split,37,adaboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",26,3,2,28
+smote_before_split,37,bagging,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,2,28
+smote_before_split,37,decision_tree,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,1,29
+smote_before_split,37,logistic_regression,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",24,5,5,25
+smote_before_split,37,svm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,5,25
+smote_before_split,37,knn,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,37,naive_bayes,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,10,20
+smote_before_split,37,lightgbm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,2,28
+smote_before_split,37,random_forest,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,37,xgboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,2,28
+smote_before_split,37,adaboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,4,26
+smote_before_split,37,bagging,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,2,28
+smote_before_split,37,decision_tree,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,1,29
+smote_before_split,37,logistic_regression,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",24,5,6,24
+smote_before_split,37,svm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,37,knn,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,3,27
+smote_before_split,37,naive_bayes,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,7,23
+smote_before_split,47,lightgbm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,47,random_forest,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,47,xgboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,4,26
+smote_before_split,47,adaboost,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,47,bagging,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,10,20
+smote_before_split,47,decision_tree,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,4,26
+smote_before_split,47,logistic_regression,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,10,20
+smote_before_split,47,svm,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,11,19
+smote_before_split,47,knn,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,5,25
+smote_before_split,47,naive_bayes,all,none,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,12,18
+smote_before_split,47,lightgbm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,4,26
+smote_before_split,47,random_forest,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,47,xgboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,4,26
+smote_before_split,47,adaboost,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,6,24
+smote_before_split,47,bagging,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,7,23
+smote_before_split,47,decision_tree,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",28,1,5,25
+smote_before_split,47,logistic_regression,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,10,20
+smote_before_split,47,svm,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,6,24
+smote_before_split,47,knn,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",29,0,5,25
+smote_before_split,47,naive_bayes,selected,correlation+RFE,"LEAKY: scaling and SMOTE on all rows, then row-level split",27,2,11,19

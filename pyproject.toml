@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parkinsons-voice-ml"
+version = "0.1.0"
+description = "Reproduction of speech-based Parkinson's disease classification on the UCI Parkinsons data, with a speaker-aware evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Md Zakir Hossain" }]
+dependencies = [
+    "numpy==2.4.6",
+    "pandas==3.1.2",
+    "scipy==1.17.1",
+    "scikit-learn==1.9.1",
+    "imbalanced-learn==0.14.2",
+    "lightgbm==4.7.0",
+    "xgboost==3.2.0",
+    "matplotlib==3.11.2",
+    "PyYAML==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.7",
+]
+app = [
+    "streamlit==1.68.0",
+]
+notebook = [
+    "nbformat==5.11.1",
+    "nbclient==0.11.0",
+    "ipykernel==7.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+src = ["src"]
+exclude = ["notebooks"]

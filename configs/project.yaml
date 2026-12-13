@@ -1,0 +1,25 @@
+project_owner: "Md Zakir Hossain"
+github_username: "MdZakirHossain01"
+github_repository: "parkinsons-voice-ml-md-zakir-hossain"
+dataset:
+  name: "UCI Parkinsons"
+  url: "https://archive.ics.uci.edu/dataset/174/parkinsons"
+  download_url: "https://archive.ics.uci.edu/static/public/174/parkinsons.zip"
+  member: "parkinsons.data"
+  raw_path: "data/raw/parkinsons.data"
+  target: "status"
+  positive_class: 1
+  license: "CC BY 4.0"
+  sha256: null   # optional pin; the retrieved checksum is always written to the manifest
+evaluation:
+  seeds: [7, 17, 27, 37, 47]
+  test_size: 0.20
+  cv_folds: 10
+  correlation_threshold: 0.85
+  rfe_features: 8    # below the 10-11 features that survive the correlation filter, so RFE acts
+  rfe_ranker_trees: 50
+  protocols: ["row_level", "speaker_aware"]
+  diagnostic_protocols: ["smote_before_split"]
+  n_jobs: 6   # parallel protocol/seed jobs; does not change results
+output:
+  dpi: 300

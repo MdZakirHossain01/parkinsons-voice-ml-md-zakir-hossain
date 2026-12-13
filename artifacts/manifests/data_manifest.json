@@ -1,0 +1,132 @@
+{
+  "dataset": "UCI Parkinsons",
+  "source_url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+  "download_url": "https://archive.ics.uci.edu/static/public/174/parkinsons.zip",
+  "license": "CC BY 4.0",
+  "retrieved_utc": "2026-12-13T22:41:57.537873+00:00",
+  "sha256": "a36116c2deac07895b79ce97a2f99a1b3720ac4892995ff5c3b9ccb397ed2bc5",
+  "rows": 195,
+  "columns": 24,
+  "dtypes": {
+    "name": "str",
+    "MDVP:Fo(Hz)": "float64",
+    "MDVP:Fhi(Hz)": "float64",
+    "MDVP:Flo(Hz)": "float64",
+    "MDVP:Jitter(%)": "float64",
+    "MDVP:Jitter(Abs)": "float64",
+    "MDVP:RAP": "float64",
+    "MDVP:PPQ": "float64",
+    "Jitter:DDP": "float64",
+    "MDVP:Shimmer": "float64",
+    "MDVP:Shimmer(dB)": "float64",
+    "Shimmer:APQ3": "float64",
+    "Shimmer:APQ5": "float64",
+    "MDVP:APQ": "float64",
+    "Shimmer:DDA": "float64",
+    "NHR": "float64",
+    "HNR": "float64",
+    "status": "int64",
+    "RPDE": "float64",
+    "DFA": "float64",
+    "spread1": "float64",
+    "spread2": "float64",
+    "D2": "float64",
+    "PPE": "float64"
+  },
+  "feature_names": [
+    "MDVP:Fo(Hz)",
+    "MDVP:Fhi(Hz)",
+    "MDVP:Flo(Hz)",
+    "MDVP:Jitter(%)",
+    "MDVP:Jitter(Abs)",
+    "MDVP:RAP",
+    "MDVP:PPQ",
+    "Jitter:DDP",
+    "MDVP:Shimmer",
+    "MDVP:Shimmer(dB)",
+    "Shimmer:APQ3",
+    "Shimmer:APQ5",
+    "MDVP:APQ",
+    "Shimmer:DDA",
+    "NHR",
+    "HNR",
+    "RPDE",
+    "DFA",
+    "spread1",
+    "spread2",
+    "D2",
+    "PPE"
+  ],
+  "n_features": 22,
+  "class_counts": {
+    "0": 48,
+    "1": 147
+  },
+  "positive_class": "status = 1 (Parkinson's disease, per the UCI variable description)",
+  "duplicate_rows": 0,
+  "missing_values": 0,
+  "speaker_id_available": true,
+  "seeds": [
+    7,
+    17,
+    27,
+    37,
+    47
+  ],
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "config": {
+    "project_owner": "Md Zakir Hossain",
+    "github_username": "SET_EXPLICITLY",
+    "github_repository": "SET_EXPLICITLY",
+    "dataset": {
+      "name": "UCI Parkinsons",
+      "url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+      "download_url": "https://archive.ics.uci.edu/static/public/174/parkinsons.zip",
+      "member": "parkinsons.data",
+      "raw_path": "data/raw/parkinsons.data",
+      "target": "status",
+      "positive_class": 1,
+      "license": "CC BY 4.0",
+      "sha256": null
+    },
+    "evaluation": {
+      "seeds": [
+        7,
+        17,
+        27,
+        37,
+        47
+      ],
+      "test_size": 0.2,
+      "cv_folds": 10,
+      "correlation_threshold": 0.85,
+      "rfe_features": 8,
+      "rfe_ranker_trees": 50,
+      "protocols": [
+        "row_level",
+        "speaker_aware"
+      ],
+      "diagnostic_protocols": [
+        "smote_before_split"
+      ],
+      "n_jobs": 6
+    },
+    "output": {
+      "dpi": 300
+    }
+  },
+  "speaker_codes": 32,
+  "speaker_codes_by_class": {
+    "healthy": 8,
+    "parkinsons": 24
+  }
+}
